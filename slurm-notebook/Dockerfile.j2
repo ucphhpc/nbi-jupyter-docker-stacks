@@ -7,7 +7,7 @@ ARG SLURM_DOWNLOAD_URL="https://download.schedmd.com/slurm/slurm-${SLURM_VERSION
 ARG OPENMPI_MAJOR_VERSION={{ OPENMPI_MAJOR_VERSION }}
 ARG OPENMPI_MINOR_VERSION={{ OPENMPI_MINOR_VERSION }}
 ARG OPENMPI_VERSION={{ OPENMPI_MAJOR_VERSION }}.{{ OPENMPI_MINOR_VERSION }}
-ARG OPENMPI_DOWNLOAD_MD5={{ OPENMPI_DOWNLOAD_MD5 }}
+ARG OPENMPI_DOWNLOAD_SHA256={{ OPENMPI_DOWNLOAD_SHA256 }}
 ARG OPENMPI_DOWNLOAD_URL="https://download.open-mpi.org/release/open-mpi/v${OPENMPI_MAJOR_VERSION}/openmpi-${OPENMPI_VERSION}.tar.bz2"
 ARG PACKAGE_TIMEOUT=60
 
@@ -95,7 +95,7 @@ RUN cd \
 # OpenMPI
 RUN cd \
     && wget -O openmpi.tar.bz2 "${OPENMPI_DOWNLOAD_URL}" \
-    && echo "${OPENMPI_DOWNLOAD_MD5}" openmpi.tar.bz2 | md5sum -c - \
+    && echo "${OPENMPI_DOWNLOAD_SHA256}" openmpi.tar.bz2 | sha256sum -c - \
     && mkdir -p /opt/openmpi-${OPENMPI_VERSION} \
     && tar jxf openmpi.tar.bz2 -C /opt/openmpi-${OPENMPI_VERSION} --strip-components=1 \
     && cd /opt/openmpi-${OPENMPI_VERSION} \
