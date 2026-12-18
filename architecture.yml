@@ -5,13 +5,13 @@ architecture:
       parent:
         owner: quay.io/jupyter
         image: base-notebook
-        tag: lab-4.6.4
+        tag: lab-4.6.7
         pipeline_dependent: false
-    4.6.4:
+    4.6.7:
       parent:
         owner: quay.io/jupyter
         image: base-notebook
-        tag: lab-4.6.4
+        tag: lab-4.6.7
         pipeline_dependent: false
   python-notebook:
     latest:
@@ -20,11 +20,11 @@ architecture:
         image: base-notebook
         tag: latest
         pipeline_dependent: true
-    4.6.4:
+    4.6.7:
       parent:
         owner: ucphhpc
         image: base-notebook
-        tag: 4.6.4
+        tag: 4.6.7
         pipeline_dependent: true
   statistics-notebook:
     latest:
@@ -33,11 +33,11 @@ architecture:
         image: python-notebook
         tag: latest
         pipeline_dependent: true
-    4.6.4:
+    4.6.7:
       parent:
         owner: ucphhpc
         image: python-notebook
-        tag: 4.6.4
+        tag: 4.6.7
         pipeline_dependent: true
   r-notebook:
     latest:
@@ -46,11 +46,11 @@ architecture:
         image: python-notebook
         tag: latest
         pipeline_dependent: true
-    4.6.4:
+    4.6.7:
       parent:
         owner: ucphhpc
         image: python-notebook
-        tag: 4.6.4
+        tag: 4.6.7
         pipeline_dependent: true
   slurm-notebook:
     latest:
@@ -60,11 +60,11 @@ architecture:
         tag: latest
         pipeline_dependent: true
       parameters:
-        SLURM_VERSION: 25.11.8
-        SLURM_DOWNLOAD_SHA256: 34ace13f81011add6094569d13bfc4006ad8868201c2236e2905443c7e526393
+        SLURM_VERSION: 25.11.9
+        SLURM_DOWNLOAD_SHA256: d238138c6c029045f3764b75f142171266992d07f47970e089fae386b1031cdb
         OPENMPI_MAJOR_VERSION: 4.1
-        OPENMPI_MINOR_VERSION: 1
-        OPENMPI_DOWNLOAD_MD5: 9aa7cb64a8b1a773cac719e700d5bb2a
+        OPENMPI_MINOR_VERSION: 8
+        OPENMPI_DOWNLOAD_SHA256: 466f68e3132a1dc02710cc2011fafced8336d98359fa2dae4dddcfd5719f12a9
     25.05.9:
       parent:
         owner: ucphhpc
@@ -75,20 +75,32 @@ architecture:
         SLURM_VERSION: 25.05.9
         SLURM_DOWNLOAD_SHA256: 7be633820df896df819ac2e9f2ebd0824de509515e5fb78ba1c19da2453b39ed
         OPENMPI_MAJOR_VERSION: 4.1
-        OPENMPI_MINOR_VERSION: 1
-        OPENMPI_DOWNLOAD_MD5: 9aa7cb64a8b1a773cac719e700d5bb2a
-    25.11.8:
+        OPENMPI_MINOR_VERSION: 8
+        OPENMPI_DOWNLOAD_SHA256: 466f68e3132a1dc02710cc2011fafced8336d98359fa2dae4dddcfd5719f12a9
+    25.11.5:
       parent:
         owner: ucphhpc
         image: python-notebook
         tag: latest
         pipeline_dependent: true
       parameters:
-        SLURM_VERSION: 25.11.8
-        SLURM_DOWNLOAD_SHA256: 34ace13f81011add6094569d13bfc4006ad8868201c2236e2905443c7e526393
+        SLURM_VERSION: 25.11.5
+        SLURM_DOWNLOAD_SHA256: c95361df00a035571c101834cd3988c224a38c4a3c8c67252aedb7527d447277
         OPENMPI_MAJOR_VERSION: 4.1
-        OPENMPI_MINOR_VERSION: 1
-        OPENMPI_DOWNLOAD_MD5: 9aa7cb64a8b1a773cac719e700d5bb2a
+        OPENMPI_MINOR_VERSION: 8
+        OPENMPI_DOWNLOAD_SHA256: 466f68e3132a1dc02710cc2011fafced8336d98359fa2dae4dddcfd5719f12a9
+    25.11.9:
+      parent:
+        owner: ucphhpc
+        image: python-notebook
+        tag: latest
+        pipeline_dependent: true
+      parameters:
+        SLURM_VERSION: 25.11.9
+        SLURM_DOWNLOAD_SHA256: d238138c6c029045f3764b75f142171266992d07f47970e089fae386b1031cdb
+        OPENMPI_MAJOR_VERSION: 4.1
+        OPENMPI_MINOR_VERSION: 8
+        OPENMPI_DOWNLOAD_SHA256: 466f68e3132a1dc02710cc2011fafced8336d98359fa2dae4dddcfd5719f12a9
     26.05.5:
       parent:
         owner: ucphhpc
@@ -99,20 +111,20 @@ architecture:
         SLURM_VERSION: 26.05.5
         SLURM_DOWNLOAD_SHA256: 4680cafc82b0689865c885eb703441e7ebf764896c40fd03a50f2fcb60664f68
         OPENMPI_MAJOR_VERSION: 4.1
-        OPENMPI_MINOR_VERSION: 1
-        OPENMPI_DOWNLOAD_MD5: 9aa7cb64a8b1a773cac719e700d5bb2a
-    4.6.4:
+        OPENMPI_MINOR_VERSION: 8
+        OPENMPI_DOWNLOAD_SHA256: 466f68e3132a1dc02710cc2011fafced8336d98359fa2dae4dddcfd5719f12a9
+    4.6.7:
       parent:
         owner: ucphhpc
         image: python-notebook
-        tag: 4.6.4
+        tag: 4.6.7
         pipeline_dependent: true
       parameters:
-        SLURM_VERSION: 25.11.8
-        SLURM_DOWNLOAD_SHA256: 34ace13f81011add6094569d13bfc4006ad8868201c2236e2905443c7e526393
+        SLURM_VERSION: 25.11.9
+        SLURM_DOWNLOAD_SHA256: d238138c6c029045f3764b75f142171266992d07f47970e089fae386b1031cdb
         OPENMPI_MAJOR_VERSION: 4.1
-        OPENMPI_MINOR_VERSION: 1
-        OPENMPI_DOWNLOAD_MD5: 9aa7cb64a8b1a773cac719e700d5bb2a
+        OPENMPI_MINOR_VERSION: 8
+        OPENMPI_DOWNLOAD_SHA256: 466f68e3132a1dc02710cc2011fafced8336d98359fa2dae4dddcfd5719f12a9
   python-cuda-notebook:
     latest:
       parent:
@@ -123,11 +135,11 @@ architecture:
       extra_template: res/templates/cuda/Dockerfile.cuda
       extra_template_files:
         - res/templates/cuda/requirements.txt
-    4.6.4:
+    4.6.7:
       parent:
         owner: ucphhpc
         image: python-notebook
-        tag: 4.6.4
+        tag: 4.6.7
         pipeline_dependent: true
       extra_template: res/templates/cuda/Dockerfile.cuda
       extra_template_files:
@@ -139,11 +151,11 @@ architecture:
         image: python-cuda-notebook
         tag: latest
         pipeline_dependent: true
-    4.6.4:
+    4.6.7:
       parent:
         owner: ucphhpc
         image: python-cuda-notebook
-        tag: 4.6.4
+        tag: 4.6.7
         pipeline_dependent: true
   datascience-notebook:
     latest:
@@ -152,11 +164,11 @@ architecture:
         image: python-notebook
         tag: latest
         pipeline_dependent: true
-    4.6.4:
+    4.6.7:
       parent:
         owner: ucphhpc
         image: python-notebook
-        tag: 4.6.4
+        tag: 4.6.7
         pipeline_dependent: true
   fenics-notebook:
     latest:
@@ -165,11 +177,11 @@ architecture:
         image: python-notebook
         tag: latest
         pipeline_dependent: true
-    4.6.4:
+    4.6.7:
       parent:
         owner: ucphhpc
         image: python-notebook
-        tag: 4.6.4
+        tag: 4.6.7
         pipeline_dependent: true
   qsharp-notebook:
     latest:
@@ -178,11 +190,11 @@ architecture:
         image: python-notebook
         tag: latest
         pipeline_dependent: true
-    4.6.4:
+    4.6.7:
       parent:
         owner: ucphhpc
         image: python-notebook
-        tag: 4.6.4
+        tag: 4.6.7
         pipeline_dependent: true
   hpc-notebook:
     latest:
@@ -197,11 +209,11 @@ architecture:
         image: slurm-notebook
         tag: 25.05.9
         pipeline_dependent: true
-    25.11.8:
+    25.11.9:
       parent:
         owner: ucphhpc
         image: slurm-notebook
-        tag: 25.11.8
+        tag: 25.11.9
         pipeline_dependent: true
     26.05.5:
       parent:
@@ -209,11 +221,11 @@ architecture:
         image: slurm-notebook
         tag: 26.05.5
         pipeline_dependent: true
-    4.6.4:
+    4.6.7:
       parent:
         owner: ucphhpc
         image: slurm-notebook
-        tag: 4.6.4
+        tag: 4.6.7
         pipeline_dependent: true
   hpc-ocean-notebook:
     latest:
@@ -228,11 +240,11 @@ architecture:
         image: slurm-notebook
         tag: 25.05.9
         pipeline_dependent: true
-    25.11.8:
+    25.11.9:
       parent:
         owner: ucphhpc
         image: slurm-notebook
-        tag: 25.11.8
+        tag: 25.11.9
         pipeline_dependent: true
     26.05.5:
       parent:
@@ -240,11 +252,11 @@ architecture:
         image: slurm-notebook
         tag: 26.05.5
         pipeline_dependent: true
-    4.6.4:
+    4.6.7:
       parent:
         owner: ucphhpc
         image: slurm-notebook
-        tag: 4.6.4
+        tag: 4.6.7
         pipeline_dependent: true
   hpc-gpu-notebook:
     latest:
@@ -283,11 +295,11 @@ architecture:
       extra_template: res/templates/cuda/Dockerfile.cuda
       extra_template_files:
         - res/templates/cuda/requirements.txt
-    25.11.8:
+    25.11.9:
       parent:
         owner: ucphhpc
         image: hpc-notebook
-        tag: 25.11.8
+        tag: 25.11.9
         pipeline_dependent: true
       parameters:
         nvhome: /opt/nvidia/hpc_sdk
@@ -319,11 +331,11 @@ architecture:
       extra_template: res/templates/cuda/Dockerfile.cuda
       extra_template_files:
         - res/templates/cuda/requirements.txt
-    4.6.4:
+    4.6.7:
       parent:
         owner: ucphhpc
         image: hpc-notebook
-        tag: 4.6.4
+        tag: 4.6.7
         pipeline_dependent: true
       parameters:
         nvhome: /opt/nvidia/hpc_sdk
@@ -344,11 +356,11 @@ architecture:
         image: datascience-notebook
         tag: latest
         pipeline_dependent: true
-    4.6.4:
+    4.6.7:
       parent:
         owner: ucphhpc
         image: datascience-notebook
-        tag: 4.6.4
+        tag: 4.6.7
         pipeline_dependent: true
   geo-notebook:
     latest:
@@ -357,11 +369,11 @@ architecture:
         image: python-notebook
         tag: latest
         pipeline_dependent: true
-    4.6.4:
+    4.6.7:
       parent:
         owner: ucphhpc
         image: python-notebook
-        tag: 4.6.4
+        tag: 4.6.7
         pipeline_dependent: true
   bio-notebook:
     latest:
@@ -370,11 +382,11 @@ architecture:
         image: r-notebook
         tag: latest
         pipeline_dependent: true
-    4.6.4:
+    4.6.7:
       parent:
         owner: ucphhpc
         image: r-notebook
-        tag: 4.6.4
+        tag: 4.6.7
         pipeline_dependent: true
   bio-bigdata-notebook:
     latest:
@@ -383,11 +395,11 @@ architecture:
         image: r-notebook
         tag: latest
         pipeline_dependent: true
-    4.6.4:
+    4.6.7:
       parent:
         owner: ucphhpc
         image: r-notebook
-        tag: 4.6.4
+        tag: 4.6.7
         pipeline_dependent: true
   bio-bsa-notebook:
     latest:
@@ -396,11 +408,11 @@ architecture:
         image: r-notebook
         tag: latest
         pipeline_dependent: true
-    4.6.4:
+    4.6.7:
       parent:
         owner: ucphhpc
         image: r-notebook
-        tag: 4.6.4
+        tag: 4.6.7
         pipeline_dependent: true
   tropical-crop-notebook:
     latest:
@@ -409,11 +421,11 @@ architecture:
         image: r-notebook
         tag: latest
         pipeline_dependent: true
-    4.6.4:
+    4.6.7:
       parent:
         owner: ucphhpc
         image: r-notebook
-        tag: 4.6.4
+        tag: 4.6.7
         pipeline_dependent: true
   jwst-notebook:
     latest:
@@ -422,11 +434,11 @@ architecture:
         image: python-notebook
         tag: latest
         pipeline_dependent: true
-    4.6.4:
+    4.6.7:
       parent:
         owner: ucphhpc
         image: python-notebook
-        tag: 4.6.4
+        tag: 4.6.7
         pipeline_dependent: true
   julia-notebook:
     latest:
@@ -440,11 +452,11 @@ architecture:
         JULIA_MINOR_VERSION: "12"
         JULIA_DOWNLOAD_MD5: a18d306672a0659ef4a909f80d647359
         JULIA_CPU_TARGET: generic;icelake-server,clone_all;znver3,clone_all;znver2,clone_all;skylake-avx512,clone_all
-    4.6.4:
+    4.6.7:
       parent:
         owner: ucphhpc
         image: base-notebook
-        tag: 4.6.4
+        tag: 4.6.7
         pipeline_dependent: true
       parameters:
         JULIA_MAJOR_VERSION: "1.10"
@@ -458,11 +470,11 @@ architecture:
         image: datascience-notebook
         tag: latest
         pipeline_dependent: true
-    4.6.4:
+    4.6.7:
       parent:
         owner: ucphhpc
         image: datascience-notebook
-        tag: 4.6.4
+        tag: 4.6.7
         pipeline_dependent: true
   cmis-notebook:
     latest:
@@ -471,9 +483,9 @@ architecture:
         image: base-notebook
         tag: latest
         pipeline_dependent: true
-    4.6.4:
+    4.6.7:
       parent:
         owner: ucphhpc
         image: base-notebook
-        tag: 4.6.4
+        tag: 4.6.7
         pipeline_dependent: true
